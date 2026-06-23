@@ -112,19 +112,19 @@ Tracks parking status and vehicle information.
 
 ### Dashboard
 
-![Dashboard](screenshots/1.png)
+![Dashboard](screenshots/dashboard.png)
 
 ### Booking Page
 
-![Booking Page](screenshots/2.png)
+![Booking Page](screenshots/booking-page.png)
 
-### Booking 
+### Booking Form
 
-![QR Ticket](screenshots/3.png)
+![Booking Form](screenshots/booking-form.png)
 
 ### QR Ticket
 
-![QR Ticket](screenshots/4.png)
+![QR Ticket](screenshots/qr-ticket.png)
 
 ## Future Enhancements
 
